@@ -1,0 +1,5 @@
+user_id,station,direction,time
+user1,think_tank_terminus,IN,2022-04-04T09:40:00
+user1,core_cross,OUT,2022-04-04T13:55:00
+user2,think_tank_terminus,IN,2022-04-04T09:50:00
+user2,think_tank_terminus,OUT,2022-04-04T10:10:00

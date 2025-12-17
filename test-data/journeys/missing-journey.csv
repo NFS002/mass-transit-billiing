@@ -1,0 +1,5 @@
+user_id,station,direction,time
+u1,a,IN,2022-01-01T08:00:00
+u1,a,IN,2022-01-01T10:00:00
+u1,b,OUT,2022-01-01T10:30:00
+u2,a,OUT,2022-01-01T09:00:00
